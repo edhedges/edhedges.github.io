@@ -6,12 +6,11 @@ const About = () => {
       <h2>About</h2>
       <hr />
       <p>
-        I'm living life in KCMO with my wife and
-        kids. Currently building and leading engineering at {' '}
-        <a href="https://carputty.com" target={'_blank'}>
-          Carputty
-        </a>{' '}
-        where we're re-engineering auto finance.
+        I'm living life in KCMO with my wife and kids. I run{' '}
+        <a href="https://hedgesoftllc.com">HedgeSoft</a>, where I advise, lead,
+        and build AI and software products for companies. I'm also a co-founder
+        of <a href="https://911geo.com">911 Geo</a>, where we're building data
+        management software for next-generation 911.
       </p>
       <p>
         I graduated from{' '}
