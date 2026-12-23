@@ -13,7 +13,13 @@ const Portfolio = () => {
       <h3>Past Work</h3>
       <ul>
         <li>
-          Full stack development and later Director of Engineering - Consumer App at <a href="https://bloom.co">Bloom</a>.
+          Director of Engineering at{' '}
+          <a href="https://carputty.com">Carputty</a>. I led the teams and the
+          architecture behind Flexline, a line of credit for vehicles that
+          funded $52M+ in auto loans.
+        </li>
+        <li>
+          Full stack development and later Director of Engineering - Consumer App at Bloom.
           I designed and built platform features with a focus on third party integrations, open source libraries, and consumer mobile app apis.
           I went on to lead the consumer mobile app team as we shipped native iOS and Android apps that gave users the ability to create decentralized
           identities, claim and share verifiable credentials, and enroll in credit and hack monitoring products.
@@ -32,7 +38,7 @@ const Portfolio = () => {
           .
         </li>
         <li>
-          Full stack web applications for various ScriptPro produts, including{' '}
+          Full stack web applications for various ScriptPro products, including{' '}
           <a href="http://www.scriptpro.com/Products/SP-Central-Pharmacy-Management-System/">
             Pharmacy Management Software System
           </a>{' '}
