@@ -667,3 +667,53 @@ pre tt:after {
   font-size: 1.1rem;
   margin-left: 8px;
 }
+
+:root {
+  color-scheme: light dark;
+  --page: #fff;
+  --title: #2e404c;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #12181c;
+    --title: #f1f5f7;
+  }
+  html,
+  body {
+    background: var(--page);
+  }
+  body {
+    color: #cdd7dd;
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    color: var(--title);
+  }
+  a,
+  a:visited {
+    color: #f79a66;
+  }
+  hr {
+    background: #36434b;
+  }
+  pre,
+  code,
+  tt {
+    background-color: #1e272d;
+  }
+  pre code {
+    background: none;
+  }
+  blockquote {
+    border-left-color: #4a5a64;
+  }
+  td,
+  th {
+    border-bottom-color: #36434b;
+  }
+}

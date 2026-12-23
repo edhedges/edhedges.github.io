@@ -5,7 +5,7 @@ import React from 'react'
 const Header = ({ siteTitle }) => (
   <div
     style={{
-      background: `#fff`,
+      background: `var(--page)`,
     }}
   >
     <div
@@ -22,7 +22,7 @@ const Header = ({ siteTitle }) => (
         <Link
           to="/"
           style={{
-            color: `#2E404C`,
+            color: `var(--title)`,
             textDecoration: `none`,
           }}
         >
