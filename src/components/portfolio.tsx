@@ -1,5 +1,4 @@
 import React from 'react'
-import resume from '../pdf/Resume.pdf'
 
 const Portfolio = () => {
   return (
@@ -8,7 +7,7 @@ const Portfolio = () => {
       <hr />
       <h3>Qualifications</h3>
       <p>
-        <a href={resume}>Résumé</a>
+        <a href="/Resume.pdf">Résumé</a>
       </p>
       <h3>Past Work</h3>
       <ul>
